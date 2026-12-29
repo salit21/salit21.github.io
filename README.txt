@@ -1,23 +1,31 @@
-MOJE ŚMIECI – STRUMIEŃ
+MOJE ŚMIECI – STRUMIEŃ 2027
 
-Ustawienia: ciemny motyw; przypomnienie 1 dzień przed odbiorem, o 16:00.
-Harmonogram: oficjalny harmonogram miasta Strumień 2026, zabudowa jednorodzinna.
+Wersja dla miasta Strumień, zabudowa jednorodzinna.
+Dane odczytane z oficjalnego harmonogramu 2027 (2 strony).
 
-WAŻNE O POWIADOMIENIACH:
-Najpewniejszy sposób na alarmy na iPhonie to zaimportowanie pliku .ics wygenerowanego przyciskiem „Dodaj przypomnienia do iPhone'a”. Zdarzenia mają alarm 14 godzin przed godziną odbioru (odbiór ustawiony technicznie na 06:00), czyli poprzedniego dnia o 16:00.
+INSTALACJA / AKTUALIZACJA GITHUB PAGES
+1. Otwórz repozytorium https://github.com/salit21/salit21.github.io
+2. Wejdź do katalogu głównego repozytorium.
+3. Add file -> Upload files.
+4. Przeciągnij zawartość tego folderu (index.html, sw.js, manifest.webmanifest,
+   icon-192.png, icon-512.png). Możesz również przesłać plik .ics.
+5. Commit changes.
+6. Otwórz https://salit21.github.io. Jeśli widzisz starą wersję, zamknij aplikację
+   i otwórz ponownie; w razie potrzeby odśwież stronę w Safari/Chrome.
 
-Instalacja jako PWA:
-1. Umieść zawartość folderu na hostingu HTTPS (np. GitHub Pages).
-2. Otwórz adres strony w Safari na iPhonie.
-3. Wybierz Udostępnij → Dodaj do ekranu początkowego.
-4. Otwórz aplikację z ikony.
-5. Kliknij „Dodaj przypomnienia do iPhone'a”, otwórz pobrany plik i dodaj wydarzenia do Kalendarza.
+PRZYPOMNIENIA
+Plik moje-smieci-strumien-2027.ics zawiera 72 terminy, każdy z alarmem
+dzień wcześniej o 16:00. Zaimportuj go do systemowego Kalendarza telefonu,
+aby alarmy działały niezależnie od otwarcia aplikacji.
 
-Sam plik HTML otwarty lokalnie nie może być zainstalowany jako pełna PWA. Do instalacji PWA wymagany jest adres HTTPS.
+ŹRÓDŁO
+Oficjalny harmonogram Urzędu Miejskiego w Strumieniu na 2027 r.,
+miasto Strumień, zabudowa jednorodzinna.
+Popiół: tylko luzem w pojemnikach przystosowanych do mechanicznego odbioru;
+ciepły popiół nie jest odbierany.
+Bioodpady: luzem w pojemnikach przystosowanych do mechanicznego odbioru.
+Gabaryty i zużyty sprzęt RTV/AGD: 30.06.2027.
 
-Źródło harmonogramu:
-https://www.strumien.pl/harmonogram-odbioru-smieci
-PDF miasta Strumień 2026:
-https://strumien.pl/userfiles/2025/Nowy%20folder/HARMONOGRAM%20STRUMIEn%202026.pdf
-
-Uwaga: harmonogram obejmuje miasto Strumień, zabudowę jednorodzinną. Termin gabarytów i elektroodpadów 29.06.2026 jest już przeszły. Przed następnym rokiem należy zaktualizować daty na podstawie nowego harmonogramu.
+UWAGA
+W aplikacji pozostawiono informację o zasadach odbioru popiołu i bioodpadów.
+Przed każdym sezonem sprawdź ewentualne komunikaty urzędu o zmianach.
