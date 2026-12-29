@@ -14,7 +14,7 @@ INSTALACJA / AKTUALIZACJA GITHUB PAGES
    i otwórz ponownie; w razie potrzeby odśwież stronę w Safari/Chrome.
 
 PRZYPOMNIENIA
-Plik moje-smieci-strumien-2027.ics zawiera 72 terminy, każdy z alarmem
+Plik moje-smieci-strumien-2027.ics zawiera 77 terminów, każdy z alarmem
 dzień wcześniej o 16:00. Zaimportuj go do systemowego Kalendarza telefonu,
 aby alarmy działały niezależnie od otwarcia aplikacji.
 

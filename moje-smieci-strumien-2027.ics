@@ -6,12 +6,25 @@ METHOD:PUBLISH
 X-WR-CALNAME:Moje śmieci – Strumień 2027
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:smieci-2027-0-2027-01-08@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-0-2027-01-04@moje-smieci.local
+DTSTAMP:20261229T190000Z
+DTSTART;TZID=Europe/Warsaw:20270104T060000
+DTEND;TZID=Europe/Warsaw:20270104T070000
+SUMMARY:Odpady niesegregowane
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady niesegregowane
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smieci-2027-1-2027-01-08@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270108T060000
 DTEND;TZID=Europe/Warsaw:20270108T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -19,12 +32,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-1-2027-01-13@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-2-2027-01-13@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270113T060000
 DTEND;TZID=Europe/Warsaw:20270113T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -32,12 +45,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-2-2027-01-14@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-3-2027-01-14@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270114T060000
 DTEND;TZID=Europe/Warsaw:20270114T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -45,12 +58,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-3-2027-01-21@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-4-2027-01-21@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270121T060000
 DTEND;TZID=Europe/Warsaw:20270121T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -58,12 +71,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-4-2027-01-22@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-5-2027-01-22@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270122T060000
 DTEND;TZID=Europe/Warsaw:20270122T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -71,12 +84,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-5-2027-02-05@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-6-2027-02-05@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270205T060000
 DTEND;TZID=Europe/Warsaw:20270205T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -84,12 +97,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-6-2027-02-10@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-7-2027-02-10@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270210T060000
 DTEND;TZID=Europe/Warsaw:20270210T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -97,12 +110,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-7-2027-02-17@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-8-2027-02-17@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270217T060000
 DTEND;TZID=Europe/Warsaw:20270217T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -110,12 +123,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-8-2027-02-18@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-9-2027-02-18@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270218T060000
 DTEND;TZID=Europe/Warsaw:20270218T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -123,12 +136,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-9-2027-02-26@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-10-2027-02-26@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270226T060000
 DTEND;TZID=Europe/Warsaw:20270226T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -136,12 +149,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-10-2027-03-05@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-11-2027-03-05@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270305T060000
 DTEND;TZID=Europe/Warsaw:20270305T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -149,12 +162,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-11-2027-03-10@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-12-2027-03-10@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270310T060000
 DTEND;TZID=Europe/Warsaw:20270310T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -162,12 +175,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-12-2027-03-23@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-13-2027-03-23@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270323T060000
 DTEND;TZID=Europe/Warsaw:20270323T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -175,12 +188,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-13-2027-03-24@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-14-2027-03-24@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270324T060000
 DTEND;TZID=Europe/Warsaw:20270324T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -188,12 +201,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-14-2027-03-25@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-15-2027-03-25@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270325T060000
 DTEND;TZID=Europe/Warsaw:20270325T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -201,12 +214,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-15-2027-04-02@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-16-2027-04-02@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270402T060000
 DTEND;TZID=Europe/Warsaw:20270402T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -214,12 +227,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-16-2027-04-07@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-17-2027-04-07@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270407T060000
 DTEND;TZID=Europe/Warsaw:20270407T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -227,12 +240,25 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-17-2027-04-16@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-18-2027-04-09@moje-smieci.local
+DTSTAMP:20261229T190000Z
+DTSTART;TZID=Europe/Warsaw:20270409T060000
+DTEND;TZID=Europe/Warsaw:20270409T070000
+SUMMARY:Odpady niesegregowane
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady niesegregowane
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smieci-2027-19-2027-04-16@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270416T060000
 DTEND;TZID=Europe/Warsaw:20270416T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -240,12 +266,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-18-2027-04-22@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-20-2027-04-22@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270422T060000
 DTEND;TZID=Europe/Warsaw:20270422T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -253,12 +279,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-19-2027-04-23@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-21-2027-04-23@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270423T060000
 DTEND;TZID=Europe/Warsaw:20270423T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -266,12 +292,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-20-2027-04-28@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-22-2027-04-28@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270428T060000
 DTEND;TZID=Europe/Warsaw:20270428T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -279,12 +305,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-21-2027-04-30@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-23-2027-04-30@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270430T060000
 DTEND;TZID=Europe/Warsaw:20270430T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -292,12 +318,25 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-22-2027-05-12@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-24-2027-05-07@moje-smieci.local
+DTSTAMP:20261229T190000Z
+DTSTART;TZID=Europe/Warsaw:20270507T060000
+DTEND;TZID=Europe/Warsaw:20270507T070000
+SUMMARY:Odpady niesegregowane
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady niesegregowane
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smieci-2027-25-2027-05-12@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270512T060000
 DTEND;TZID=Europe/Warsaw:20270512T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -305,12 +344,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-23-2027-05-14@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-26-2027-05-14@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270514T060000
 DTEND;TZID=Europe/Warsaw:20270514T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -318,12 +357,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-24-2027-05-20@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-27-2027-05-20@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270520T060000
 DTEND;TZID=Europe/Warsaw:20270520T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -331,12 +370,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-25-2027-05-21@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-28-2027-05-21@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270521T060000
 DTEND;TZID=Europe/Warsaw:20270521T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -344,12 +383,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-26-2027-05-26@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-29-2027-05-26@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270526T060000
 DTEND;TZID=Europe/Warsaw:20270526T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -357,12 +396,25 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-27-2027-06-09@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-30-2027-06-04@moje-smieci.local
+DTSTAMP:20261229T190000Z
+DTSTART;TZID=Europe/Warsaw:20270604T060000
+DTEND;TZID=Europe/Warsaw:20270604T070000
+SUMMARY:Odpady niesegregowane
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady niesegregowane
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smieci-2027-31-2027-06-09@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270609T060000
 DTEND;TZID=Europe/Warsaw:20270609T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -370,12 +422,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-28-2027-06-11@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-32-2027-06-11@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270611T060000
 DTEND;TZID=Europe/Warsaw:20270611T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -383,12 +435,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-29-2027-06-17@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-33-2027-06-17@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270617T060000
 DTEND;TZID=Europe/Warsaw:20270617T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -396,12 +448,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-30-2027-06-18@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-34-2027-06-18@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270618T060000
 DTEND;TZID=Europe/Warsaw:20270618T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -409,12 +461,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-31-2027-06-25@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-35-2027-06-25@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270625T060000
 DTEND;TZID=Europe/Warsaw:20270625T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -422,12 +474,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-32-2027-06-28@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-36-2027-06-28@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270628T060000
 DTEND;TZID=Europe/Warsaw:20270628T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -435,12 +487,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-33-2027-06-30@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-37-2027-06-30@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270630T060000
 DTEND;TZID=Europe/Warsaw:20270630T070000
 SUMMARY:Gabaryty i elektroodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -448,12 +500,25 @@ DESCRIPTION:Jutro odbiór: Gabaryty i elektroodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-34-2027-07-07@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-38-2027-07-02@moje-smieci.local
+DTSTAMP:20261229T190000Z
+DTSTART;TZID=Europe/Warsaw:20270702T060000
+DTEND;TZID=Europe/Warsaw:20270702T070000
+SUMMARY:Odpady niesegregowane
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Jutro odbiór: Odpady niesegregowane
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smieci-2027-39-2027-07-07@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270707T060000
 DTEND;TZID=Europe/Warsaw:20270707T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -461,12 +526,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-35-2027-07-09@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-40-2027-07-09@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270709T060000
 DTEND;TZID=Europe/Warsaw:20270709T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -474,12 +539,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-36-2027-07-16@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-41-2027-07-16@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270716T060000
 DTEND;TZID=Europe/Warsaw:20270716T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -487,12 +552,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-37-2027-07-22@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-42-2027-07-22@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270722T060000
 DTEND;TZID=Europe/Warsaw:20270722T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -500,12 +565,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-38-2027-07-23@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-43-2027-07-23@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270723T060000
 DTEND;TZID=Europe/Warsaw:20270723T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -513,12 +578,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-39-2027-07-30@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-44-2027-07-30@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270730T060000
 DTEND;TZID=Europe/Warsaw:20270730T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -526,12 +591,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-40-2027-08-04@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-45-2027-08-04@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270804T060000
 DTEND;TZID=Europe/Warsaw:20270804T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -539,12 +604,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-41-2027-08-05@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-46-2027-08-05@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270805T060000
 DTEND;TZID=Europe/Warsaw:20270805T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -552,12 +617,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-42-2027-08-11@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-47-2027-08-11@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270811T060000
 DTEND;TZID=Europe/Warsaw:20270811T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -565,12 +630,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-43-2027-08-13@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-48-2027-08-13@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270813T060000
 DTEND;TZID=Europe/Warsaw:20270813T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -578,12 +643,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-44-2027-08-20@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-49-2027-08-20@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270820T060000
 DTEND;TZID=Europe/Warsaw:20270820T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -591,12 +656,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-45-2027-08-25@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-50-2027-08-25@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270825T060000
 DTEND;TZID=Europe/Warsaw:20270825T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -604,12 +669,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-46-2027-08-27@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-51-2027-08-27@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270827T060000
 DTEND;TZID=Europe/Warsaw:20270827T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -617,12 +682,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-47-2027-09-03@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-52-2027-09-03@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270903T060000
 DTEND;TZID=Europe/Warsaw:20270903T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -630,12 +695,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-48-2027-09-08@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-53-2027-09-08@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270908T060000
 DTEND;TZID=Europe/Warsaw:20270908T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -643,12 +708,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-49-2027-09-10@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-54-2027-09-10@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270910T060000
 DTEND;TZID=Europe/Warsaw:20270910T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -656,12 +721,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-50-2027-09-17@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-55-2027-09-17@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270917T060000
 DTEND;TZID=Europe/Warsaw:20270917T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -669,12 +734,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-51-2027-09-23@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-56-2027-09-23@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270923T060000
 DTEND;TZID=Europe/Warsaw:20270923T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -682,12 +747,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-52-2027-09-24@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-57-2027-09-24@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20270924T060000
 DTEND;TZID=Europe/Warsaw:20270924T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -695,12 +760,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-53-2027-10-01@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-58-2027-10-01@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271001T060000
 DTEND;TZID=Europe/Warsaw:20271001T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -708,12 +773,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-54-2027-10-08@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-59-2027-10-08@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271008T060000
 DTEND;TZID=Europe/Warsaw:20271008T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -721,12 +786,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-55-2027-10-13@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-60-2027-10-13@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271013T060000
 DTEND;TZID=Europe/Warsaw:20271013T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -734,12 +799,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-56-2027-10-15@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-61-2027-10-15@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271015T060000
 DTEND;TZID=Europe/Warsaw:20271015T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -747,12 +812,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-57-2027-10-19@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-62-2027-10-19@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271019T060000
 DTEND;TZID=Europe/Warsaw:20271019T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -760,12 +825,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-58-2027-10-20@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-63-2027-10-20@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271020T060000
 DTEND;TZID=Europe/Warsaw:20271020T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -773,12 +838,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-59-2027-10-22@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-64-2027-10-22@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271022T060000
 DTEND;TZID=Europe/Warsaw:20271022T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -786,12 +851,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-60-2027-10-29@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-65-2027-10-29@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271029T060000
 DTEND;TZID=Europe/Warsaw:20271029T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -799,12 +864,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-61-2027-11-10@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-66-2027-11-10@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271110T060000
 DTEND;TZID=Europe/Warsaw:20271110T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -812,12 +877,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-62-2027-11-12@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-67-2027-11-12@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271112T060000
 DTEND;TZID=Europe/Warsaw:20271112T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -825,12 +890,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-63-2027-11-17@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-68-2027-11-17@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271117T060000
 DTEND;TZID=Europe/Warsaw:20271117T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -838,12 +903,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-64-2027-11-19@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-69-2027-11-19@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271119T060000
 DTEND;TZID=Europe/Warsaw:20271119T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -851,12 +916,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-65-2027-11-24@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-70-2027-11-24@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271124T060000
 DTEND;TZID=Europe/Warsaw:20271124T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -864,12 +929,12 @@ DESCRIPTION:Jutro odbiór: Popiół
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-66-2027-11-26@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-71-2027-11-26@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271126T060000
 DTEND;TZID=Europe/Warsaw:20271126T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -877,12 +942,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-67-2027-12-08@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-72-2027-12-08@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271208T060000
 DTEND;TZID=Europe/Warsaw:20271208T070000
 SUMMARY:Papier i szkło
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -890,12 +955,12 @@ DESCRIPTION:Jutro odbiór: Papier i szkło
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-68-2027-12-10@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-73-2027-12-10@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271210T060000
 DTEND;TZID=Europe/Warsaw:20271210T070000
 SUMMARY:Bioodpady
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -903,12 +968,12 @@ DESCRIPTION:Jutro odbiór: Bioodpady
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-69-2027-12-16@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-74-2027-12-16@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271216T060000
 DTEND;TZID=Europe/Warsaw:20271216T070000
 SUMMARY:Plastik i metale
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -916,12 +981,12 @@ DESCRIPTION:Jutro odbiór: Plastik i metale
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-70-2027-12-17@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-75-2027-12-17@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271217T060000
 DTEND;TZID=Europe/Warsaw:20271217T070000
 SUMMARY:Odpady niesegregowane
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
@@ -929,12 +994,12 @@ DESCRIPTION:Jutro odbiór: Odpady niesegregowane
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:smieci-2027-71-2027-12-21@moje-smieci.local
-DTSTAMP:20261229T145700Z
+UID:smieci-2027-76-2027-12-21@moje-smieci.local
+DTSTAMP:20261229T190000Z
 DTSTART;TZID=Europe/Warsaw:20271221T060000
 DTEND;TZID=Europe/Warsaw:20271221T070000
 SUMMARY:Popiół
-DESCRIPTION:Odbiór odpadów – Strumień. Wystaw odpady poprzedniego wieczoru.
+DESCRIPTION:Odbiór odpadów – Strumień. Przypomnienie dzień wcześniej o 16:00.
 BEGIN:VALARM
 TRIGGER:-PT14H
 ACTION:DISPLAY
